@@ -23,7 +23,7 @@ export default function RaiseCardExample() {
         name: "MedAI",
         industry: "Healthcare",
         location: "San Francisco, CA",
-        logo: null,
+        logo: undefined,
         founder: {
           firstName: "Dr. Emily",
           lastName: "Chen",
@@ -44,7 +44,7 @@ export default function RaiseCardExample() {
         name: "EcoStyle",
         industry: "E-commerce",
         location: "Austin, TX",
-        logo: null,
+        logo: undefined,
         founder: {
           firstName: "Maria",
           lastName: "Rodriguez",
@@ -65,7 +65,7 @@ export default function RaiseCardExample() {
         name: "LearnSmart",
         industry: "Education",
         location: "Boston, MA",
-        logo: null,
+        logo: undefined,
         founder: {
           firstName: "James",
           lastName: "Wilson",

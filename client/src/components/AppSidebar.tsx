@@ -29,7 +29,7 @@ import { Badge } from "@/components/ui/badge";
 const currentUser = {
   firstName: "John",
   lastName: "Doe", 
-  role: "founder" as const,
+  role: "founder" as "founder" | "investor" | "admin",
   profilePicture: null,
 };
 

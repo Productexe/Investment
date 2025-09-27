@@ -7,7 +7,7 @@ import { useState } from "react";
 
 // todo: remove mock functionality
 const currentUser = {
-  role: "founder" as const,
+  role: "founder" as "founder" | "investor" | "admin",
   firstName: "John",
   lastName: "Doe",
 };
@@ -27,7 +27,7 @@ const mockRecentRaises = [
       name: "MedAI",
       industry: "Healthcare",
       location: "San Francisco, CA",
-      logo: null,
+      logo: undefined,
       founder: {
         firstName: "Dr. Emily",
         lastName: "Chen",
@@ -48,7 +48,7 @@ const mockRecentRaises = [
       name: "EcoStyle",
       industry: "E-commerce",
       location: "Austin, TX",
-      logo: null,
+      logo: undefined,
       founder: {
         firstName: "Maria",
         lastName: "Rodriguez",

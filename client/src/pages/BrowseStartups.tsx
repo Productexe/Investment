@@ -19,7 +19,7 @@ const mockRaises = [
       name: "MedAI",
       industry: "Healthcare",
       location: "San Francisco, CA",
-      logo: null,
+      logo: undefined,
       founder: {
         firstName: "Dr. Emily",
         lastName: "Chen",
@@ -40,7 +40,7 @@ const mockRaises = [
       name: "EcoStyle",
       industry: "E-commerce",
       location: "Austin, TX",
-      logo: null,
+      logo: undefined,
       founder: {
         firstName: "Maria",
         lastName: "Rodriguez",
@@ -61,7 +61,7 @@ const mockRaises = [
       name: "LearnSmart",
       industry: "Education",
       location: "Boston, MA",
-      logo: null,
+      logo: undefined,
       founder: {
         firstName: "James",
         lastName: "Wilson",
@@ -82,7 +82,7 @@ const mockRaises = [
       name: "PayFlow",
       industry: "Finance",
       location: "New York, NY",
-      logo: null,
+      logo: undefined,
       founder: {
         firstName: "Alex",
         lastName: "Thompson",
@@ -103,7 +103,7 @@ const mockRaises = [
       name: "PropTech AI",
       industry: "Real Estate",
       location: "Miami, FL",
-      logo: null,
+      logo: undefined,
       founder: {
         firstName: "Sarah",
         lastName: "Kim",
@@ -124,7 +124,7 @@ const mockRaises = [
       name: "GreenDelivery",
       industry: "Food & Beverage",
       location: "Seattle, WA",
-      logo: null,
+      logo: undefined,
       founder: {
         firstName: "Michael",
         lastName: "Davis",
